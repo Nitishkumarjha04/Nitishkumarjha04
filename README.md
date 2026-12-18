@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**Nitishkumarjha04/Nitishkumarjha04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nitish Kumar 👋
 
-Here are some ideas to get you started:
+### Aspiring Java Full Stack Developer | B.E. IT Student (2027)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring software developer interested in building practical web applications and backend systems.
+
+- 🎓 Pursuing B.E. in Information Technology.
+- ☕ Learning Java Full Stack Development.
+- 💻 Working with React.js, Node.js and MongoDB.
+- 🗄️ Learning SQL and database development.
+- 🤖 Interested in Machine Learning and AI.
+
+### Technical Skills
+
+- **Languages:** Java, Python, JavaScript
+- **Frontend:** HTML, CSS, React.js
+- **Backend:** Node.js, Express.js
+- **Database:** SQL, MongoDB
+- **Tools:** VS Code, Git, GitHub
+
+### Featured Projects
+
+- **ShareGear India:** Community Equipment Rental Platform
+- **Deepfake Voice Detection:** Machine Learning-based audio classification
+
+### Currently Learning
+
+- Advanced Java
+- JDBC
+- Spring Boot 
+- Backend Development
+
+### Connect With Me
+
+- GitHub: https://github.com/Nitishkumarjha04
+
+
